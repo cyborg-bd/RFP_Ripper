@@ -1,0 +1,17 @@
+# Python junk
+__pycache__/
+*.py[cod]
+
+# Security
+config.py
+.env
+
+# Data (Ignore all inputs)
+*.pdf
+data/
+
+# Ignore all Excel files...
+*.xlsx
+
+# ...EXCEPT the sample output you want to share
+!sample/OMFV_Compliance_Matrix_Example.xlsx
